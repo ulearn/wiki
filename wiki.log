@@ -1,0 +1,343 @@
+[2025-11-17T11:22:55.448Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T11:22:59.658Z] > Ready on http://localhost:3000
+[2025-11-17T11:23:02.929Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T11:23:52.068Z]  ○ Compiling / ...
+[2025-11-17T11:27:39.537Z]  ✓ Compiled in 6.5s
+[2025-11-17T11:27:52.454Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T11:27:56.753Z] > Ready on http://localhost:3000
+[2025-11-17T11:28:00.043Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T11:29:10.860Z]  ○ Compiling / ...
+[2025-11-17T11:57:27.291Z] ERROR:  ⨯ {}
+[2025-11-17T11:57:27.611Z] ERROR:  ⨯ {
+  "page": "/"
+}
+[2025-11-17T11:57:27.677Z]  ✓ Compiled in 51.1s
+[2025-11-17T11:57:34.024Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T11:57:37.741Z] > Ready on http://localhost:3000
+[2025-11-17T11:58:20.319Z]  ○ Compiling / ...
+[2025-11-17T11:59:59.994Z] ERROR:  ⨯ {}
+[2025-11-17T12:00:00.363Z] ERROR:  ⨯ {
+  "page": "/"
+}
+[2025-11-17T12:00:03.536Z]  ○ Compiling /_error ...
+[2025-11-17T12:00:22.930Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T12:00:27.802Z] > Ready on http://localhost:3000
+[2025-11-17T12:00:30.987Z]  ○ Compiling / ...
+[2025-11-17T12:01:21.450Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T12:01:25.919Z] ERROR:  ⨯ Unable to acquire lock at /home/hub/public_html/wiki/scripts/nextra/.next/dev/lock, is another instance of next dev running?
+[2025-11-17T12:01:25.921Z]    Suggestion: If you intended to restart next dev, terminate the other process, and then try again.
+[2025-11-17T12:01:45.355Z] ERROR:  ⨯ {}
+[2025-11-17T12:01:45.935Z] ERROR:  ⨯ {
+  "page": "/"
+}
+[2025-11-17T12:01:49.125Z]  ○ Compiling /_error ...
+[2025-11-17T18:13:55.960Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:13:58.629Z] > Ready on http://localhost:3000
+[2025-11-17T18:14:01.736Z]  ○ Compiling / ...
+[2025-11-17T18:15:27.513Z] ERROR:  ⨯ {
+  "digest": "329978270"
+}
+[2025-11-17T18:15:41.598Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:15:44.549Z] > Ready on http://localhost:3000
+[2025-11-17T18:15:47.737Z]  ○ Compiling / ...
+[2025-11-17T18:16:14.384Z] ERROR:  ⨯ {
+  "digest": "329978270"
+}
+[2025-11-17T18:16:14.825Z] ERROR:  ⨯ {
+  "digest": "329978270"
+}
+[2025-11-17T18:16:29.780Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:16:34.032Z] > Ready on http://localhost:3000
+[2025-11-17T18:16:37.199Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T18:17:07.505Z] ERROR:  ⨯ {
+  "digest": "329978270"
+}
+[2025-11-17T18:17:17.435Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:17:21.211Z] > Ready on http://localhost:3000
+[2025-11-17T18:17:24.396Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T18:17:31.707Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:17:34.428Z] > Ready on http://localhost:3000
+[2025-11-17T18:17:37.526Z]  ○ Compiling / ...
+[2025-11-17T18:17:58.012Z] ERROR:  ⨯ {
+  "digest": "329978270"
+}
+[2025-11-17T18:19:18.162Z] ERROR:  ⨯ {
+  "digest": "329978270"
+}
+[2025-11-17T18:20:34.498Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:20:40.099Z] > Ready on http://localhost:3000
+[2025-11-17T18:20:43.236Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T18:21:04.673Z] ERROR:  ⨯ {
+  "digest": "299972050"
+}
+[2025-11-17T18:21:17.034Z]  ○ Compiling / ...
+[2025-11-17T18:21:17.367Z] ERROR:  ⨯ {
+  "digest": "299972050"
+}
+[2025-11-17T18:21:33.083Z]  ✓ Compiled in 127ms
+[2025-11-17T18:21:45.151Z] ERROR:  ⨯ {
+  "digest": "299972050"
+}
+[2025-11-17T18:23:06.443Z] ERROR:  ⨯ {
+  "digest": "299972050"
+}
+[2025-11-17T18:23:27.944Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:23:30.184Z] > Ready on http://localhost:3000
+[2025-11-17T18:23:33.279Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T18:24:04.352Z]  ✓ Compiled in 1008ms
+[2025-11-17T18:24:20.433Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:24:22.995Z] > Ready on http://localhost:3000
+[2025-11-17T18:24:26.132Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T18:24:51.476Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:24:54.562Z] > Ready on http://localhost:3000
+[2025-11-17T18:24:57.708Z]  ○ Compiling / ...
+[2025-11-17T18:26:24.438Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:26:27.562Z] > Ready on http://localhost:3000
+[2025-11-17T18:26:30.666Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T18:26:57.423Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:27:00.226Z] > Ready on http://localhost:3000
+[2025-11-17T18:27:03.363Z]  ○ Compiling /getting-started ...
+[2025-11-17T18:27:17.412Z] ERROR:  ⨯ {
+  "digest": "3891897952"
+}
+[2025-11-17T18:27:17.642Z] ERROR:  ⨯ {
+  "digest": "3891897952"
+}
+[2025-11-17T18:27:19.822Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:27:21.741Z] > Ready on http://localhost:3000
+[2025-11-17T18:28:25.638Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:28:28.534Z] > Ready on http://localhost:3000
+[2025-11-17T18:28:31.670Z]  ○ Compiling /_not-found/page ...
+[2025-11-17T18:33:51.932Z] ERROR: {}
+[2025-11-17T18:33:57.923Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:34:00.558Z] ERROR: {}
+[2025-11-17T18:34:03.822Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:34:06.543Z] ERROR: {}
+[2025-11-17T18:35:14.234Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:35:21.682Z] > Ready on http://localhost:3000
+[2025-11-17T18:35:25.012Z]  ○ Compiling / ...
+[2025-11-17T18:35:53.646Z] ERROR:  ⨯ {
+  "digest": "2706330810"
+}
+[2025-11-17T18:35:56.515Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:35:59.325Z] > Ready on http://localhost:3000
+[2025-11-17T18:36:28.350Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:36:33.058Z] > Ready on http://localhost:3000
+[2025-11-17T18:36:36.203Z]  ○ Compiling / ...
+[2025-11-17T18:36:53.770Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:36:57.567Z] ERROR:  ⨯ Unable to acquire lock at /home/hub/public_html/wiki/.next/dev/lock, is another instance of next dev running?
+[2025-11-17T18:36:57.581Z]    Suggestion: If you intended to restart next dev, terminate the other process, and then try again.
+[2025-11-17T18:37:02.704Z] ERROR:  ⨯ {
+  "digest": "2706330810"
+}
+[2025-11-17T18:37:03.046Z] ERROR:  ⨯ {
+  "digest": "2706330810"
+}
+[2025-11-17T18:37:05.632Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:37:08.185Z] > Ready on http://localhost:3000
+[2025-11-17T18:38:03.794Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:38:07.313Z] > Ready on http://localhost:3000
+[2025-11-17T18:38:10.433Z]  ○ Compiling / ...
+[2025-11-17T18:38:27.678Z] ERROR:  ⨯ {
+  "digest": "2706330810"
+}
+[2025-11-17T18:39:30.579Z] ERROR: {}
+[2025-11-17T18:39:38.419Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:39:44.956Z] > Ready on http://localhost:3000
+[2025-11-17T18:39:45.347Z] ERROR:  ⨯ {
+  "name": "TurbopackInternalError",
+  "__NEXT_ERROR_CODE": "TurbopackInternalError"
+}
+[2025-11-17T18:39:48.374Z]  ○ Compiling /_error ...
+[2025-11-17T18:40:08.190Z] ERROR:  ⨯ {}
+[2025-11-17T18:40:09.360Z] ERROR:  ⨯ {}
+[2025-11-17T18:40:39.547Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:40:47.469Z] 
+[2025-11-17T18:40:47.474Z]    We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[2025-11-17T18:40:47.475Z]    The following mandatory changes were made to your tsconfig.json:
+
+[2025-11-17T18:40:47.475Z]    	- jsx was set to preserve (next.js implements its own optimized jsx transform)
+[2025-11-17T18:40:47.476Z] 
+[2025-11-17T18:40:48.952Z] > Ready on http://localhost:3000
+[2025-11-17T18:40:49.579Z]  ○ Compiling /_not-found ...
+[2025-11-17T18:41:11.396Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T18:41:41.128Z]  ✓ Compiled /_not-found in 52.1s (2005 modules)
+[2025-11-17T18:41:48.349Z]  ✓ Compiled in 7.2s (1991 modules)
+[2025-11-17T18:41:51.071Z] ERROR:  ⨯ {
+  "digest": "3114775753"
+}
+[2025-11-17T18:42:00.332Z]  ✓ Compiled in 1069ms (839 modules)
+[2025-11-17T18:42:23.888Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:42:30.052Z] > Ready on http://localhost:3000
+[2025-11-17T18:42:30.791Z]  ○ Compiling /_not-found ...
+[2025-11-17T18:42:56.274Z]  ✓ Compiled /_not-found in 26.1s (1376 modules)
+[2025-11-17T18:42:57.539Z] ERROR:  ⨯ {
+  "digest": "639945965"
+}
+[2025-11-17T18:43:02.024Z]  ○ Compiling / ...
+[2025-11-17T18:43:02.666Z]  ✓ Compiled / in 1148ms (1367 modules)
+[2025-11-17T18:43:03.290Z] ERROR:  ⨯ {
+  "digest": "639945965"
+}
+[2025-11-17T18:43:07.572Z] ERROR:  ⨯ {
+  "digest": "639945965"
+}
+[2025-11-17T18:44:09.388Z] ERROR:  ⨯ {
+  "digest": "639945965"
+}
+[2025-11-17T18:44:56.140Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T18:45:12.663Z]  ✓ Compiled in 22s (1470 modules)
+[2025-11-17T18:45:14.174Z]  ✓ Compiled in 1162ms (1470 modules)
+[2025-11-17T18:45:23.212Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:45:28.660Z] > Ready on http://localhost:3000
+[2025-11-17T18:45:29.268Z]  ○ Compiling / ...
+[2025-11-17T18:45:34.275Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T18:45:40.305Z]  ✓ Compiled / in 11.5s (1990 modules)
+[2025-11-17T18:45:45.127Z]  ✓ Compiled in 4.8s (1470 modules)
+[2025-11-17T18:45:47.486Z] ERROR:  ⨯ {
+  "digest": "3114775753"
+}
+[2025-11-17T18:45:50.513Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T18:45:51.673Z]  ✓ Compiled /favicon.ico in 1662ms (1487 modules)
+[2025-11-17T18:45:54.882Z] ERROR:  ⨯ {
+  "digest": "3114775753"
+}
+[2025-11-17T18:46:11.160Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:46:15.456Z] > Ready on http://localhost:3000
+[2025-11-17T18:46:16.048Z]  ○ Compiling / ...
+[2025-11-17T18:46:22.567Z]  ✓ Compiled / in 7s (1990 modules)
+[2025-11-17T18:46:24.831Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T18:46:25.572Z]  ✓ Compiled in 3s (1470 modules)
+[2025-11-17T18:46:27.559Z] ERROR:  ⨯ {
+  "digest": "3114775753"
+}
+[2025-11-17T18:46:31.106Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T18:46:32.335Z]  ✓ Compiled /favicon.ico in 1814ms (1487 modules)
+[2025-11-17T18:47:12.703Z]  ✓ Compiled in 1449ms (1487 modules)
+[2025-11-17T18:47:42.220Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:47:47.891Z] > Ready on http://localhost:3000
+[2025-11-17T18:47:48.959Z]  ○ Compiling / ...
+[2025-11-17T18:47:52.878Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T18:47:59.462Z]  ✓ Compiled / in 11.5s (1990 modules)
+[2025-11-17T18:48:02.586Z]  ✓ Compiled in 3.1s (1470 modules)
+[2025-11-17T18:48:08.438Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T18:48:09.093Z]  ✓ Compiled /favicon.ico in 1155ms (1487 modules)
+[2025-11-17T18:48:28.903Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:48:33.319Z] > Ready on http://localhost:3000
+[2025-11-17T18:48:34.164Z]  ○ Compiling / ...
+[2025-11-17T18:48:39.230Z]  ✓ Compiled / in 5.8s (1990 modules)
+[2025-11-17T18:48:41.175Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T18:48:41.806Z]  ✓ Compiled in 2.6s (1470 modules)
+[2025-11-17T18:48:47.459Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T18:48:48.824Z]  ✓ Compiled /favicon.ico in 1890ms (1487 modules)
+[2025-11-17T18:49:34.957Z]  ○ Compiling /about ...
+[2025-11-17T18:49:35.883Z]  ✓ Compiled /about in 1487ms (2008 modules)
+[2025-11-17T18:50:48.552Z]  ✓ Compiled in 87ms
+[2025-11-17T18:51:01.219Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T18:51:07.218Z] > Ready on http://localhost:3000
+[2025-11-17T18:51:07.824Z]  ○ Compiling / ...
+[2025-11-17T18:51:12.459Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T18:51:18.109Z]  ✓ Compiled / in 10.8s (1999 modules)
+[2025-11-17T18:51:20.890Z]  ✓ Compiled in 2.8s (1477 modules)
+[2025-11-17T18:51:26.667Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T18:51:27.240Z]  ✓ Compiled /favicon.ico in 1073ms (1494 modules)
+[2025-11-17T18:58:22.088Z]  ✓ Compiled in 90ms
+[2025-11-17T21:50:59.551Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T21:51:06.284Z] > Ready on http://localhost:3000
+[2025-11-17T21:51:07.374Z]  ○ Compiling / ...
+[2025-11-17T21:51:12.588Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T21:51:52.099Z]  ✓ Compiled / in 45.7s (2038 modules)
+[2025-11-17T21:51:55.756Z]  ✓ Compiled in 3.6s (1504 modules)
+[2025-11-17T21:52:02.007Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T21:52:03.240Z]  ✓ Compiled /favicon.ico in 1770ms (1521 modules)
+[2025-11-17T21:52:57.973Z]  ✓ Compiled in 330ms (100 modules)
+[2025-11-17T21:53:01.067Z]  ○ Compiling /getting-started ...
+[2025-11-17T21:53:04.113Z]  ✓ Compiled /getting-started in 3.6s (2055 modules)
+[2025-11-17T21:53:04.875Z]  ✓ Compiled in 734ms (1521 modules)
+[2025-11-17T21:53:07.118Z]  ○ Compiling /about ...
+[2025-11-17T21:53:08.294Z]  ✓ Compiled /about in 1716ms (2059 modules)
+[2025-11-17T21:53:13.239Z]  ✓ Compiled in 795ms (1504 modules)
+[2025-11-17T21:56:46.403Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T21:56:51.772Z] > Ready on http://localhost:3000
+[2025-11-17T21:56:52.828Z]  ○ Compiling / ...
+[2025-11-17T21:56:57.515Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T21:57:04.375Z]  ✓ Compiled / in 12.5s (2038 modules)
+[2025-11-17T21:57:07.343Z]  ✓ Compiled in 2.9s (1504 modules)
+[2025-11-17T21:57:12.506Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T21:57:12.616Z]  ✓ Compiled /favicon.ico in 1019ms (1521 modules)
+[2025-11-17T22:05:40.386Z]  ✓ Compiled in 148ms
+[2025-11-17T22:05:41.963Z]  ✓ Compiled in 1178ms (534 modules)
+[2025-11-17T22:07:07.753Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T22:07:12.421Z] > Ready on http://localhost:3000
+[2025-11-17T22:07:13.024Z]  ○ Compiling / ...
+[2025-11-17T22:07:17.291Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T22:07:25.506Z]  ✓ Compiled / in 13s (2141 modules)
+[2025-11-17T22:07:27.988Z]  ✓ Compiled in 2.5s (1607 modules)
+[2025-11-17T22:07:33.349Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T22:07:33.422Z]  ✓ Compiled /favicon.ico in 708ms (1624 modules)
+[2025-11-17T22:07:41.402Z]  ○ Compiling /mission ...
+[2025-11-17T22:08:19.765Z]  ✓ Compiled /policy/admissions in 38.9s (2164 modules)
+[2025-11-17T22:08:24.875Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T22:08:30.391Z] > Ready on http://localhost:3000
+[2025-11-17T22:08:31.426Z]  ○ Compiling /policy/admissions ...
+[2025-11-17T22:08:35.129Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T22:09:23.779Z]  ✓ Compiled /company-structure in 53.2s (2145 modules)
+[2025-11-17T22:09:29.524Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T22:09:30.551Z]  ✓ Compiled /favicon.ico in 1532ms (1628 modules)
+[2025-11-17T22:09:40.619Z]  ○ Compiling /policy/admissions/non-eu-and-visa-students ...
+[2025-11-17T22:09:42.202Z]  ✓ Compiled /policy/admissions/non-eu-and-visa-students in 2.1s (2164 modules)
+[2025-11-17T22:11:44.256Z]  ○ Compiling /company-structure/committees ...
+[2025-11-17T22:11:45.788Z]  ✓ Compiled /company-structure/committees in 2s (2141 modules)
+[2025-11-17T22:12:19.273Z]  ○ Compiling /company-structure/departments-and-roles ...
+[2025-11-17T22:12:20.403Z]  ✓ Compiled /company-structure/departments-and-roles in 2s (2143 modules)
+[2025-11-17T22:12:25.442Z]  ○ Compiling /contacts ...
+[2025-11-17T22:12:25.920Z]  ✓ Compiled /contacts in 978ms (2145 modules)
+[2025-11-17T22:12:29.715Z]  ○ Compiling /home ...
+[2025-11-17T22:12:30.343Z]  ✓ Compiled /home in 1144ms (2147 modules)
+[2025-11-17T22:17:08.263Z]  ○ Compiling /process/task-bank ...
+[2025-11-17T22:17:10.260Z]  ✓ Compiled /process/task-bank in 2.5s (2141 modules)
+[2025-11-17T22:17:12.119Z]  ○ Compiling /process/walk-in-enquiries ...
+[2025-11-17T22:17:12.800Z]  ✓ Compiled /process/walk-in-enquiries in 1189ms (2143 modules)
+[2025-11-17T22:17:14.071Z]  ○ Compiling /process/task-bank/daily-tasks ...
+[2025-11-17T22:17:14.843Z]  ✓ Compiled /process/task-bank/daily-tasks in 1296ms (2145 modules)
+[2025-11-17T22:17:18.765Z]  ○ Compiling /process/task-bank/thursday ...
+[2025-11-17T22:17:20.021Z]  ✓ Compiled /process/task-bank/thursday in 1758ms (2147 modules)
+[2025-11-17T22:18:25.654Z]  ✓ Compiled in 84ms
+[2025-11-17T22:18:33.730Z]  ✓ Compiled in 967ms (534 modules)
+[2025-11-17T22:19:45.303Z]  ✓ Compiled in 1794ms (534 modules)
+[2025-11-17T22:55:17.273Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T22:55:27.770Z] > Ready on http://localhost:3000
+[2025-11-17T23:40:37.226Z]  ○ Compiling /home ...
+[2025-11-17T23:40:43.867Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T23:40:55.133Z]  ✓ Compiled /home in 18.6s (2141 modules)
+[2025-11-17T23:40:59.085Z]  ✓ Compiled in 3.9s (1607 modules)
+[2025-11-17T23:41:01.469Z] ERROR:  ⨯ {
+  "digest": "2494397786"
+}
+[2025-11-17T23:41:57.749Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T23:42:05.697Z] > Ready on http://localhost:3000
+[2025-11-17T23:42:06.366Z]  ○ Compiling /home ...
+[2025-11-17T23:42:17.127Z]  ✓ Compiled /home in 11.3s (2141 modules)
+[2025-11-17T23:42:20.259Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T23:42:21.567Z]  ✓ Compiled in 4.4s (1607 modules)
+[2025-11-17T23:42:23.882Z] ERROR:  ⨯ {
+  "digest": "2494397786"
+}
+[2025-11-17T23:43:27.608Z]  ✓ Compiled in 180ms
+[2025-11-17T23:44:26.306Z] Logger initialized - logging to wiki.log with auto-rotation at 5000 lines
+[2025-11-17T23:44:33.192Z] > Ready on http://localhost:3000
+[2025-11-17T23:44:33.824Z]  ○ Compiling /home ...
+[2025-11-17T23:44:40.734Z] - [33mwarn[0m [nextra] Init git repository failed Discover git repo from [/home/hub/public_html/wiki] failed: could not find repository at '/home/hub/public_html/wiki'; class=Repository (6); code=NotFound (-3)
+[2025-11-17T23:44:51.926Z]  ✓ Compiled /home in 18.6s (2142 modules)
+[2025-11-17T23:44:54.854Z]  ✓ Compiled in 2.9s (1608 modules)
+[2025-11-17T23:45:01.922Z]  ○ Compiling /favicon.ico ...
+[2025-11-17T23:45:13.234Z]  ✓ Compiled / in 11.9s (1625 modules)
+[2025-11-17T23:45:21.058Z]  ✓ Compiled in 5.4s (534 modules)
+[2025-11-17T23:46:07.159Z]  ✓ Compiled in 3.2s (1625 modules)
+[2025-11-17T23:46:34.420Z]  ✓ Compiled in 194ms
+[2025-11-17T23:46:35.992Z]  ✓ Compiled in 1287ms (534 modules)
+[2025-11-17T23:48:13.557Z]  ○ Compiling /mission ...
+[2025-11-17T23:48:17.862Z]  ✓ Compiled /mission in 4.8s (2143 modules)
+[2025-11-17T23:48:19.213Z]  ✓ Compiled in 1338ms (1609 modules)
+[2025-11-17T23:51:26.367Z]  ✓ Compiled in 1447ms (534 modules)
+[2025-11-17T23:53:39.213Z]  ✓ Compiled in 139ms

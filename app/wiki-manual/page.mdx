@@ -1,0 +1,164 @@
+# Wiki Manual
+
+**A Manual for the Manual**
+
+This section documents how the ULearn Wiki itself is structured, maintained, and updated. It serves as both a reference for humans and structured instructions for AI to maintain and rebuild the wiki if needed.
+
+## Purpose
+
+The ULearn Wiki serves multiple critical functions:
+
+1. **Company Documentation** - Complete record of company structure, policies, and processes
+2. **AI Training Material** - Structured data for AI automation of business processes
+3. **Compliance Documentation** - Support for QQI TrustEd Quality Assurance scheme
+4. **Business Continuity** - Complete company knowledge for sale scenarios or key person events
+5. **Employee Training** - Onboarding and ongoing training resource
+
+## Wiki Structure Philosophy
+
+The wiki mirrors the company structure based on the QA framework (see `/home/hub/public_html/wiki/Docs/QQI-TrustEd`):
+
+```
+Mission/Vision/Values (Top Level)
+    ↓
+Policies (Company-wide rules and frameworks)
+    ↓
+Processes (Department-specific implementation)
+    ↓
+Detailed Procedures (Granular, AI-readable instructions)
+```
+
+### Why This Structure?
+
+- **Policy defines WHAT** - Company rules about nationalities, admissions, HR, finance
+- **Process defines HOW** - Departmental implementation (Admissions team processes, Sales workflows)
+- **Procedures define DETAILS** - Specific steps, automation flows, system integrations
+
+Example:
+- **Policy**: Company accepts students from specific nationalities
+- **Process**: Admissions department filters leads based on nationality
+- **Procedure**: HubSpot automation sends automated emails to MQLs, filtering based on nationality criteria
+
+## Technical Stack
+
+- **Framework**: Nextra 4.6.0 (Next.js App Router)
+- **Content Format**: MDX (Markdown with JSX)
+- **Navigation**: `_meta.js` files define menu structure
+- **Deployment**: Phusion Passenger on Node.js 20
+- **URL**: https://hub.ulearnschool.com/wiki/
+
+## Directory Structure
+
+```
+/home/hub/public_html/wiki/
+├── app/                          # Nextra pages (displayed in wiki)
+│   ├── layout.tsx                # Root layout with Nextra theme
+│   ├── page.mdx                  # Homepage
+│   ├── _meta.js                  # Top-level navigation order
+│   ├── home/                     # Home section
+│   ├── mission/                  # Mission, Vision, Values
+│   ├── company-structure/        # Org charts, departments
+│   ├── contacts/                 # Staff and supplier contacts
+│   ├── policy/                   # Company policies
+│   │   ├── _meta.js
+│   │   ├── admissions/
+│   │   ├── hr/
+│   │   └── ...
+│   ├── process/                  # Departmental processes
+│   │   ├── _meta.js
+│   │   ├── financial/
+│   │   ├── hr/
+│   │   ├── it/
+│   │   ├── software/
+│   │   └── ...
+│   └── wiki-manual/              # This section
+├── Docs/                         # Source documentation (not displayed)
+│   ├── GoogleSite/               # Original Google Sites export
+│   ├── QQI-TrustEd/              # Quality Assurance framework PDFs
+│   └── starting-explanations.md  # Context and vision
+├── scripts/
+│   ├── convert-googlesite-to-nextra.js
+│   └── utils/
+├── index.js                      # Phusion Passenger entry point
+├── next.config.mjs               # Nextra configuration
+├── package.json                  # Dependencies
+└── node_modules/
+```
+
+## Key Files Explained
+
+### `app/layout.tsx`
+Root layout that wraps all pages with Nextra theme components (navbar, sidebar, footer, search).
+
+### `_meta.js` Files
+Control navigation order and display names. Format:
+```javascript
+export default {
+  "folder-name": "Display Name",
+  "another-folder": "Another Display Name"
+}
+```
+
+### `page.mdx` Files
+Content pages written in MDX (Markdown + React components). Each folder must have a `page.mdx` to be accessible.
+
+## Maintenance Workflows
+
+See the sub-pages in this section for specific workflows:
+- Adding new pages
+- Reorganizing navigation
+- Updating from source systems
+- Video transcription integration
+- AI prompt integration
+
+## Source Systems
+
+Content comes from multiple sources:
+1. **Google Sites** - Original intranet (`Docs/GoogleSite/`)
+2. **NodeJS Directories** - fins, gads, hub (process documentation)
+3. **Video Transcriptions** - Loom and YouTube training videos
+4. **PDF Documents** - QQI-TrustEd, QA frameworks
+5. **Live Systems** - Xero, Fidelo, HubSpot, Bird.com (for process documentation)
+
+## Rebuild Instructions
+
+If the wiki needs to be rebuilt from scratch:
+
+1. **Install Dependencies**
+```bash
+cd /home/hub/public_html/wiki
+npm install
+```
+
+2. **Convert Google Sites Export**
+```bash
+node scripts/convert-googlesite-to-nextra.js
+```
+
+3. **Start Development Server**
+```bash
+touch tmp/restart.txt  # For Passenger
+# OR
+npm run dev            # For local development
+```
+
+4. **Deploy**
+Server runs automatically via Phusion Passenger at `https://hub.ulearnschool.com/wiki/`
+
+## AI Integration Notes
+
+This wiki is designed to be:
+- **Human-readable** - Clear documentation for employees
+- **AI-parseable** - Structured data for automation
+- **Comprehensive** - Enough detail for AI to execute tasks autonomously
+
+AI use cases:
+- Accounts reconciliation (Xero + Fidelo + HubSpot + Bank statements)
+- Lead engagement (Bird.com chat flows)
+- Process automation (workflow creation and maintenance)
+- Compliance documentation (TrustEd QA reporting)
+- Content improvement (syllabus generation, lesson prep)
+
+---
+
+*Last updated: November 2025*

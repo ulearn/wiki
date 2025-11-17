@@ -1,0 +1,528 @@
+hey guys so recently I was working on
+building my personal Wiki site which is
+basically a collection of all the
+resources uh useful articles or tools
+that I have come across or that I use on
+The Daily I've also started putting on
+blogs and how to guides on this page uh
+this is still a work in progress and I
+add stuff to it whenever I get time but
+I still wanted to show you guys how you
+can create your own Viki site or a
+documentation site for your personal
+project uh using something called nextra
+so nextra is a framework which is built
+on top of next CH that lets you build
+content focused websites it has all the
+great features from nextjs like file
+based routing plus the extra power to
+create markdown based content with EAS
+so for this tutorial we'll be uh going
+with the documentation theme so rather
+than setting up a new nextra project
+we'll be creating a nextjs project and
+then we will uh add on the nextra and
+the nextra theme docks uh packages as
+addons to it so I've already set up a a
+next year project and I've added the
+nextra and nextra theme dogs packages
+over it so let's go over the
+documentation once again and see what
+changes we have to make so we already
+have these
+scripts right here let me just remove
+the def from the dev script and uh
+then uh we have to create a next. config
+MJS file in our projects root directory
+so since we created the next project
+first we have a next.
+config.sys so we are just telling next
+JS that we want to use the nextra plugin
+over it so let's make the changes in the
+config uh in the TS config as well
+change update configs there we
+go all right let's go back to the
+documentation then we have to create a
+file called MDX components. JS so
+copy and let's create this file in the
+root of our
+project and inside this we have to just
+paste this code
+then all right we have to paste this
+root layout code which is going to be
+inside the layout. TSX file this is just
+basically uh creating the layout of our
+of our nextra uh
+application so let's give this children
+a type
+of react do react
+node oh this is going to be
+yeah all right and that's it let's try
+running this
+code so when you visit your project in
+the browser you'll be greeted with a
+very ugly homepage so for our project we
+just don't want a page or TSX or the
+homepage so if you're not familiar with
+the nextjs and how uh uh routing Works
+in nextjs uh nextjs uses file based
+routing which means for uh for the
+homepage there is a page. TSX file at
+the root of the app directory and for
+each uh path SL path let's say slab SL
+contact us whatever there has to be a
+folder with the same name as the path
+that you want to create so uh the same
+thing is with nextra so if I want to
+create a path called uh SL resources
+like a page called resources then I
+would have to create a folder called
+resources inside my app directory and
+then inside this Resources directory I
+would have to create a file called page.
+MD or MDX so this page do MD or MDX is
+the naming convention here it has to be
+page otherwise uh nextra will not render
+that content so let's just give it some
+dummy content here or let me just paste
+some content I have from my own Viki
+so I've pasted these
+two uh
+subheadings let me paste this text here
+as
+well all right so uh what I want to do
+is that I just don't want to have a
+homepage at all so I'll just remove this
+file past.
+TSX and I want to tell uh nextra that
+redirect me to this particular page the
+resources page whenever I go to the
+homepage right the main page so let's go
+to the next config and let's do async
+redirects return and in this return um
+array We'll add an object with this uh
+structure the source source would be the
+old URL that was going to be the
+homepage in our case and the destination
+would be the resources page and and uh
+set permanent to so it's starting the
+server again let's go in the browser and
+there we go yeah we can see that it
+cannot find the 404 page right because
+um there is no homepage uh in our
+directory p. TSX file uh we just deleted
+that so let me refresh and see if it
+compiles yep it compiles the resources
+page let that
+load all right so now now we can see the
+changes that we made so we getting the
+heading so if you're not familiar with
+markdown markdown has three types of
+headings uh The Heading one that is the
+largest heading the uh The Heading two
+that is the heading uh prefixed by two
+hashtags so as you can see here two
+hashtags a single hashtag for heading
+one two hashtags for heading two and
+three hashtags for heading three we
+don't have it here right now but yeah
+that's the that's the
+syntax then uh we H we are using the
+markdown links here which is this so the
+text that you want to be the link the
+markdown link it has to be wrapped
+inside Square braces and uh just after
+it we have to pass in the link the
+actual link that we want to put inside
+uh
+parenthesis all right and the basic the
+sorry the best thing about nextjs uh and
+nextra is that right out of the box it
+it comes with a lot of features so as
+you can see we have on our right hand
+side a complete outline of the current
+page so we are on the resources page and
+we have a few headings so we have a
+learning heading or let's say a heading
+to and a heading to useful articles
+right so we are seeing that here so if I
+have let's say
+another uh heading let's call it design
+all right and inside that design heading
+I have a
+subheading prefixed by three hashtags
+all right so let's see how that looks
+there we go so in the outline it is
+showing a hierarchy of the of the page
+so we have the heading one The Heading
+twos and the heading threes so you can
+see the UI libraries which is a heading
+three uh inside the design heading is
+showing uh in this format then just
+below it we have the these two links
+question gives a feedback and edit this
+page these two are coming from the
+layout. TSX file we'll be covering that
+in a bit and um over here we have the
+search uh documentation uh search field
+and uh on top of everything we have this
+Banner so Banners are extremely useful
+for when uh let's say you have uh you
+have a project you working on a project
+and you just released a new feature and
+you just released a new version and then
+you can just say my cool project version
+1.0.5 uh got released is released or you
+made some changes and you want to
+announce it here and so on and there we
+have uh the uh branding the uh actual
+logo that goes inside the documentation
+and on the left hand side we have this
+sidebar so this sidebar basically shows
+us the pages the hierarchy of pages that
+we have in our documentation site and we
+have this uh theme switcher as well so
+so this is all of this is coming right
+out of the box uh which nextjs sorry
+which nextra provides us with right so I
+can just change the theme to dark or
+light or we I can just leave that to the
+the system preferences and uh at the
+bottom we have the uh footer so let's
+make a few changes in the layout so
+let's go over to the layout. TSX file so
+and see let's uh let's see what is
+actually happening here so let's give
+this a metadata
+of my pool
+docs
+site and okay so now we have this Banner
+component here so uh the banner has a
+storage key prop uh this basically saves
+this value inside the storage when you
+click on the close button of the banner
+so when you revisit that page you'll not
+see the banner again
+so let's say I'm writing my project for
+uh 4.0 1.0 is
+released and the nav bar I want to write
+uh let's say this emoji and I want to
+write my
+cool project okay and uh I have a lot of
+other features here as well so um I can
+align I have this chat icon here so chat
+icon is basically this so by default uh
+nextra shows you the Discord uh chat
+icon and for the project icon you have
+the GitHub icon so you can also change
+that so let's say I want to have a
+LinkedIn icon right so let me change the
+chat
+icon to a LinkedIn icon let me just get
+that icon from my own Viki page so
+that's going to
+be let me just paste all the props here
+that I'm going to show so I have this
+logo link which is
+this and then I have this uh project
+link which is going to be the GitHub uh
+icons link and then I have this chat
+icon which is going to be a LinkedIn
+logo so um if you have a um let's say
+project on npm that is going to be uh
+sorry if you have a a Discord server
+then you can just leave this as it is
+but if you have some other uh uh chat
+icon like a twitch um account or an
+Instagram account then you can just put
+that icon so I'm just going to leave
+that as it
+is and for the chat link let's just
+change that to https sl/
+disord GG let's just leave that as it
+is and uh yeah looks
+good there we go uh we have the Discord
+icon the GitHub icon and the uh project
+uh title or the header on the nav bar so
+this is the footer so let's change that
+to
+my cool
+project and and yeah so this is the
+actual layout prop here that we are
+specifying that we are using to create
+this whole layout right so in here I
+have just passed in these components
+these uh variables that we just created
+that are that that are equal to these
+components as props so Banner Banner
+Navar is equal to Navar page map is a
+default thing then docs Pro repository
+base let's change that to something of
+ours
+so um like I have my own link as iph my
+uh Viki so uh you can just set that to
+your personal uh project so this has to
+be the uh repository of this Viki page
+or this documentation page so these
+links would point to that repository so
+I have said that here so you can just
+change this to uh let's say my project
+for the sake of the context so footer is
+uh footer so now let's say I want to
+give this a a
+custom uh placeholder for this uh search
+bar right I I don't want to have a
+search uh documentation because I have a
+search um I have a Wiki page right so we
+can also change that we can also
+customize the search component
+by creating a variable called search and
+then inside this we can just pass
+in
+Search and as prop we can pass in
+placeholder equals uh the placeholder is
+going to be search docs let's say and
+close that let's import search from
+nextra components and pass in the search
+that we just created as the prop to
+layout
+and if I save uh we can see that we just
+got search Dos let me fix that typo here
+in the
+banner
+1.0 all right so uh you can also remove
+these links um if you don't want to show
+these links you know so for that you can
+just do this
+uh edit link should be null and for the
+feedback the content has to be null
+because uh in feedback you get a lot of
+properties so you get labels and you get
+content so you have to set the content
+to null which just
+basically uh makes this uh makes these
+two links
+disappear so now let's talk about the
+file structure or the file based routing
+in extra so as I have covered earlier
+like in nextjs uh you you have to create
+folders with the names of the paths
+right so we did that here in extra as
+well but what if you have multiple
+folders okay let's say I have a tools
+path tools page and inside this I
+created a file called MDX let me just
+paste some
+content here
+so um okay so I've pasted this content
+from my own
+wikii and uh if we go back we should get
+this page what if I want the tools page
+to appear at the top of the resources
+page so how can I change that so to
+define the structure of our nextra
+sidebar what we can do is that uh we can
+create an underscore meta JS file to
+define the hierarchy right so let's
+create the underscore for meta JS file
+and inside this we have to
+export
+default an object and inside this we can
+just have uh we can just create key
+value pairs
+so for
+resources I'm going to write
+resources but inside this resources I
+just don't want to have the name I want
+to have an icon so let's say I have this
+fire icon here all right and inside the
+tools icon inside the tools uh title I
+want to have the tools icon let me
+change this lint error to for the entire
+file okay so if I look back go back to
+the page I'll see this Resources with
+the fire icon and tools with the tools
+icon but the page the URL is still
+resources so if I just want to put it at
+top of the resources page right I want
+the tools page to be first and then
+resources page I can do this so now it's
+at the top and let's say I created
+another folder let's call
+it Docker so let's create that folder as
+well app
+directory Docker inside this page.
+MDX let's copy some content
+here all right so now I have this uh
+dogger page okay okay similarly add this
+page in the docker sorry in The Meta do
+JS
+file and now we can see this okay but I
+want to have a separation between uh
+these links right I want there to be a
+there to be separator line after the
+resources page like this okay so how can
+we do that we can do that by
+creating a key value pair called triple
+hashtag and then this is going to be a
+type
+separator all right and then when we go
+back we should see this page we should
+see this uh dividing line here divider
+here and Docker page works as
+intended okay so
+now let's talk about collapsible menus
+like this so all my blogs are under this
+heading called blogs and then inside
+this I have the titles or the names of
+all the blogs so now you can see there's
+this discrepancy here the title of the
+blog is this but inside my sidebar U
+it's called there was once a Blog but
+the path is origin so how did I um even
+do that
+so what I did is that I created folder
+called blocks and inside this I created
+another folder called origin so now I
+have a path called SL blogs slash origin
+and then inside this folder I'll create
+a file called page. MDX now this is my
+first block so let's call it first block
+all right now what I want to do is that
+I I'm like if I go back to my page I
+should see this first block and first
+block and the path is slash blogs slash
+um origin but let's say I don't want to
+have the heading first block I want to
+have some other heading okay I want to
+have a heading called
+uh this is my
+first block okay and it's going to
+change that in the sidebar as well but I
+don't want to change in the Side bar so
+what I can do is that inside the blogs
+folder yeah so inside this let's
+recreate the
+origin folder and let's create the page.
+MDX file
+again
+and this is my first block and so inside
+this blocks folder we'll create a file
+called _ meta
+doj inside the blogs directory right and
+then inside here we'll do the same thing
+that we did in the root of our app
+directory in that meta JS file so export
+default and then I want to say origin is
+going to have the
+title
+um first
+blog and like a pencil icon okay
+there you go first block so this is
+different this is different and this is
+different
+okay so that's how you create uh
+collapsible menus so if you create
+another
+folder called
+uh let's say blog two and inside this
+you create another file called past.
+MDX and you give this a title of blog
+two you'll have uh another
+item inside your blogs collapsible menu
+all right so now let's talk about code
+Snippets and how we can spice up our
+code documentation by using some
+built-in features and extra
+documentation theme so let's add a
+snippet here in the tools uh
+page so let me just copy this code
+snippet here so to add a code snippet in
+mark down you have to add three back
+ticks and then the uh language of the
+code so I'm going to paste a Json code
+and then after that line paste the code
+and then uh close that block with the uh
+with the three back ticks again so if we
+see the changes on the page we'll have
+this uh code
+snippet uh that's it so now with nextra
+what we can do is that we can also give
+a name to this snippet like let's say
+this is a file so let's say you're
+creating a a make file so this is going
+to be called make file or a Docker file
+if you're creating a Docker file so this
+is a vs Cod snippit Json code so copilot
+just going to do that for
+me me remove this all right so this is
+going to have the name Json and then vs
+code snippet Json and I can also have a
+copy uh button here to copy the
+code there we go if you want to uh
+enable copy for all the code snippets on
+your documentation which is going to
+make things a lot easier what you can do
+is that you can just go here inside the
+Cons with an extra equals nextra uh
+config here and inside this you have to
+write default show copy code and then
+set that to
+true so since we made changes in the
+config it's going to restart the server
+like this and if I remove the copy from
+this code this snipet it's going to
+still
+show right so another thing is that
+let's say you want to enable line
+numbers so you can write show
+line numbers it's going to show you the
+line numbers inside your Cod
+snippet okay it's not I have to oh yeah
+I have to
+reload okay it's going to compile
+again there we go now we can see the
+line uh the lines and the code so if you
+want to highlight a few lines let's say
+I want to highlight this whole body key
+this whole body uh block so this is from
+line five to line 10 so you can specify
+a range so that's going to be curly
+braces 5 to
+10 like so and let's say I want to
+highlight the 11th line as well so or
+maybe let's say the uh the third line so
+I can just add a comma 3 comma 5 to 10
+so that's going to highlight this line
+and you uh you can also highlight uh
+substrings here so you can write uh
+um forward slash and then if I want to
+highlight this snippet this uh sorry
+this string so go back this and then
+this is going to highlight only that
+particular word okay uh and yeah that's
+it that's how you can create a
+documentation site or a Viki site for
+your own use by using nextra 4 so one
+more thing about nextra is that it comes
+with a lot of other buil-in components
+as well so if you go over to the buil-in
+components section of the dogs page
+you'll be able to see these two things
+the layout components so we have already
+uh gone over the banner head search
+footer and layout components so these
+are the content components so you get
+this bleed component then these call
+outs these
+cards and this file tree component here
+and then the steps okay then you'll also
+have access to these uh tables which is
+basically a styled non markdown um HTML
+table and then you get these tabs which
+are extremely useful for when you are
+creating uh let's say some package some
+node package which you want uh users to
+download using uh either npm or uh sorry
+um either pnpm or npm or Yan so yeah
+that's how it is thank you for watching

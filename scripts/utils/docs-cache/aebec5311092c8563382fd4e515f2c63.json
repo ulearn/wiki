@@ -1,0 +1,90 @@
+{
+  "url": "https://nextra.site/docs/docs-theme/start",
+  "title": "Docs Theme | Nextra",
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Docs Theme"
+    },
+    {
+      "level": "h2",
+      "text": "Start as a New Project"
+    },
+    {
+      "level": "h3",
+      "text": "Install"
+    },
+    {
+      "level": "h3",
+      "text": "Add Next.js config"
+    },
+    {
+      "level": "h3",
+      "text": "Add mdx-components file"
+    },
+    {
+      "level": "h3",
+      "text": "Setup search"
+    },
+    {
+      "level": "h3",
+      "text": "Create the root layout"
+    },
+    {
+      "level": "h3",
+      "text": "Render MDX files"
+    },
+    {
+      "level": "h3",
+      "text": "Run the project"
+    }
+  ],
+  "codeBlocks": [
+    "mdx-components",
+    "npm i next react react-dom nextra nextra-theme-docs",
+    "npm i next react react-dom nextra nextra-theme-docs",
+    "pnpm add next react react-dom nextra nextra-theme-docs",
+    "pnpm add next react react-dom nextra nextra-theme-docs",
+    "yarn add next react react-dom nextra nextra-theme-docs",
+    "yarn add next react react-dom nextra nextra-theme-docs",
+    "bun add next react react-dom nextra nextra-theme-docs",
+    "bun add next react react-dom nextra nextra-theme-docs",
+    "nextra-theme-docs",
+    "package.json",
+    "\"scripts\": {\n  \"dev\": \"next\",\n  \"build\": \"next build\",\n  \"start\": \"next start\"\n},",
+    "\"scripts\": {\n  \"dev\": \"next\",\n  \"build\": \"next build\",\n  \"start\": \"next start\"\n},",
+    "--turbopack",
+    "- \"dev\": \"next\",\n+ \"dev\": \"next --turbopack\",",
+    "- \"dev\": \"next\",\n+ \"dev\": \"next --turbopack\",",
+    "npm run dev",
+    "npm run dev",
+    "pnpm run dev",
+    "pnpm run dev",
+    "bun run dev",
+    "bun run dev",
+    "npm run build\nnpm run start",
+    "npm run build\nnpm run start",
+    "pnpm run build\npnpm run start",
+    "pnpm run build\npnpm run start",
+    "yarn build\nyarn run start",
+    "yarn build\nyarn run start",
+    "bun run build\nbun run start",
+    "bun run build\nbun run start",
+    "next.config.mjs",
+    "import nextra from 'nextra'\n \n// Set up Nextra with its configuration\nconst withNextra = nextra({\n  // ... Add Nextra-specific options here\n})\n \n// Export the final Next.js config with Nextra included\nexport default withNextra({\n  // ... Add regular Next.js options here\n})",
+    "import nextra from 'nextra'\n \n// Set up Nextra with its configuration\nconst withNextra = nextra({\n  // ... Add Nextra-specific options here\n})\n \n// Export the final Next.js config with Nextra included\nexport default withNextra({\n  // ... Add regular Next.js options here\n})",
+    "mdx-components",
+    "import { Footer, Layout, Navbar } from 'nextra-theme-docs'\nimport { Banner, Head } from 'nextra/components'\nimport { getPageMap } from 'nextra/page-map'\nimport 'nextra-theme-docs/style.css'\n \nexport const metadata = {\n  // Define your metadata here\n  // For more information on metadata API, see: https://nextjs.org/docs/app/building-your-application/optimizing/metadata\n}\n \nconst banner = <Banner storageKey=\"some-key\">Nextra 4.0 is released 🎉</Banner>\nconst navbar = (\n  <Navbar\n    logo={<b>Nextra</b>}\n    // ... Your additional navbar options\n  />\n)\nconst footer = <Footer>MIT {new Date().getFullYear()} © Nextra.</Footer>\n \nexport default async function RootLayout({ children }) {\n  return (\n    <html\n      // Not required, but good for SEO\n      lang=\"en\"\n      // Required to be set\n      dir=\"ltr\"\n      // Suggested by `next-themes` package https://github.com/pacocoursey/next-themes#with-app\n      suppressHydrationWarning\n    >\n      <Head\n      // ... Your additional head options\n      >\n        {/* Your additional tags should be passed as `children` of `<Head>` element */}\n      </Head>\n      <body>\n        <Layout\n          banner={banner}\n          navbar={navbar}\n          pageMap={await getPageMap()}\n          docsRepositoryBase=\"https://github.com/shuding/nextra/tree/main/docs\"\n          footer={footer}\n          // ... Your additional layout options\n        >\n          {children}\n        </Layout>\n      </body>\n    </html>\n  )\n}",
+    "import { Footer, Layout, Navbar } from 'nextra-theme-docs'\nimport { Banner, Head } from 'nextra/components'\nimport { getPageMap } from 'nextra/page-map'\nimport 'nextra-theme-docs/style.css'\n \nexport const metadata = {\n  // Define your metadata here\n  // For more information on metadata API, see: https://nextjs.org/docs/app/building-your-application/optimizing/metadata\n}\n \nconst banner = <Banner storageKey=\"some-key\">Nextra 4.0 is released 🎉</Banner>\nconst navbar = (\n  <Navbar\n    logo={<b>Nextra</b>}\n    // ... Your additional navbar options\n  />\n)\nconst footer = <Footer>MIT {new Date().getFullYear()} © Nextra.</Footer>\n \nexport default async function RootLayout({ children }) {\n  return (\n    <html\n      // Not required, but good for SEO\n      lang=\"en\"\n      // Required to be set\n      dir=\"ltr\"\n      // Suggested by `next-themes` package https://github.com/pacocoursey/next-themes#with-app\n      suppressHydrationWarning\n    >\n      <Head\n      // ... Your additional head options\n      >\n        {/* Your additional tags should be passed as `children` of `<Head>` element */}\n      </Head>\n      <body>\n        <Layout\n          banner={banner}\n          navbar={navbar}\n          pageMap={await getPageMap()}\n          docsRepositoryBase=\"https://github.com/shuding/nextra/tree/main/docs\"\n          footer={footer}\n          // ... Your additional layout options\n        >\n          {children}\n        </Layout>\n      </body>\n    </html>\n  )\n}",
+    "package.json",
+    "npm run dev",
+    "npm run dev",
+    "pnpm run dev",
+    "pnpm run dev",
+    "bun run dev",
+    "bun run dev"
+  ],
+  "tables": [],
+  "mainText": "DocumentationDocs ThemeGet StartedCopy pageDocs Theme\nNextra Docs Theme is a theme that includes almost everything you need to build a\nmodern documentation website. It includes:\n\na top navigation bar\na search bar\na pages sidebar\na table of contents (TOC)\nand other built-in components\n\nTip\nThis website itself is built with the Nextra Docs Theme.\n\nStart as a New Project\nInstallTo create a Nextra Docs site manually, you have to install Next.js,\nReact, Nextra, and Nextra Docs Theme. In your project directory, run\nthe following command to install the dependencies:npmpnpmyarnbunnpm i next react react-dom nextra nextra-theme-docspnpm add next react react-dom nextra nextra-theme-docsyarn add next react react-dom nextra nextra-theme-docsbun add next react react-dom nextra nextra-theme-docsNote\nIf you already have Next.js installed in your project, you only need to\ninstall nextra and nextra-theme-docs as the add-ons.\nAdd the following scripts to your package.json:\npackage.json\"scripts\": {\n  \"dev\": \"next\",\n  \"build\": \"next build\",\n  \"start\": \"next start\"\n},\nTip\nYou can enable Turbopack in development by appending the --turbopack flag to\nthe dev command:\npackage.json- \"dev\": \"next\",\n+ \"dev\": \"next --turbopack\",\n\nYou can start the server in development mode with the following command\naccording to your package manager:\nnpmpnpmyarnbunnpm run devpnpm run devyarn devbun run dev\nor in production mode:\nnpmpnpmyarnbunnpm run build\nnpm run startpnpm run build\npnpm run startyarn build\nyarn run startbun run build\nbun run start\nNote\nIf you’re not familiar with Next.js, note that development mode is\nsignificantly slower since Next.js compiles every page you navigate to.\n\nAdd Next.js config\nCreate a next.config.mjs file in your project’s root directory with the\nfollowing content:\nnext.config.mjsimport nextra from 'nextra'\n \n// Set up Nextra with its configuration\nconst withNextra = nextra({\n  // ... Add Nextra-specific options here\n})\n \n// Export the final Next.js config with Nextra included\nexport default withNextra({\n  // ... Add regular Next.js options here\n})\nWith this configuration, Nextra will handle Markdown files in your Next.js\nproject. For more Nextra configuration options, check out the\nGuide.\nAdd mdx-components file\nSetup search\nTo set up search, follow the instructions on the\nSearch Engine page.\nCreate the root layout\nNext, create the root layout of your application inside the app folder. This\nlayout will be used to configure your Nextra Theme:app/layout.jsximport { Footer, Layout, Navbar } from 'nextra-theme-docs'\nimport { Banner, Head } from 'nextra/components'\nimport { getPageMap } from 'nextra/page-map'\nimport 'nextra-theme-docs/style.css'\n \nexport const metadata = {\n  // Define your metadata here\n  // For more information on metadata API, see: https://nextjs.org/docs/app/building-your-application/optimizing/metadata\n}\n \nconst banner = <Banner storageKey=\"some-key\">Nextra 4.0 is released 🎉</Banner>\nconst navbar = (\n  <Navbar\n    logo={<b>Nextra</b>}\n    // ... Your additional navbar options\n  />\n)\nconst footer = <Footer>MIT {new Date().getFullYear()} © Nextra.</Footer>\n \nexport default async function RootLayout({ children }) {\n  return (\n    <html\n      // Not required, but good for SEO\n      lang=\"en\"\n      // Required to be set\n      dir=\"ltr\"\n      // Suggested by `next-themes` package https://github.com/pacocoursey/next-themes#with-app\n      suppressHydrationWarning\n    >\n      <Head\n      // ... Your additional head options\n      >\n        {/* Your additional tags should be passed as `children` of `<Head>` element */}\n      </Head>\n      <body>\n        <Layout\n          banner={banner}\n          navbar={navbar}\n          pageMap={await getPageMap()}\n          docsRepositoryBase=\"https://github.com/shuding/nextra/tree/main/docs\"\n          footer={footer}\n          // ... Your additional layout options\n        >\n          {children}\n        </Layout>\n      </body>\n    </html>\n  )\n}Render MDX files\nThere are two ways to render MDX files using file-based routing, add your MDX\nfiles via page files or\ncontent directory convention.\nRun the project\nRun the dev command specified in package.json to start developing the\nproject! 🎉\nnpmpnpmyarnbunnpm run devpnpm run devyarn devbun run dev\nSee the File Conventions for more details on\norganizing your documentation structure, and check out the\nLayout Component for configuring the docs\nsite’s theme.Last updated on September 5, 2025Docs ThemeBuilt-In Components",
+  "fetchedAt": "2025-11-16T14:01:12.304Z"
+}

@@ -1,0 +1,151 @@
+import { FileText, Phone, Users, Folder, ArrowRight, Target, BookOpen } from 'lucide-react'
+
+# Using Icons
+
+The wiki uses **Lucide React** for icons - a modern, lightweight icon library with 1000+ icons.
+
+## Why Icons?
+
+- **Visual cues** - Help users quickly identify sections
+- **Professional appearance** - Clean, consistent design
+- **Lightweight** - Small bundle size, fast loading
+- **Accessibility** - Works with screen readers
+
+## Available Icons
+
+Lucide has over 1000 icons. Common ones used in the wiki:
+
+<div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-4">
+  <div><FileText size={32} /> FileText</div>
+  <div><Phone size={32} /> Phone</div>
+  <div><Users size={32} /> Users</div>
+  <div><Folder size={32} /> Folder</div>
+  <div><Target size={32} /> Target</div>
+  <div><BookOpen size={32} /> BookOpen</div>
+  <div><ArrowRight size={32} /> ArrowRight</div>
+</div>
+
+Browse all icons: [lucide.dev/icons](https://lucide.dev/icons)
+
+## How to Use in MDX
+
+### 1. Import Icons at Top of Page
+
+```mdx
+import { FileText, Phone, Users } from 'lucide-react'
+```
+
+### 2. Use Icons Inline
+
+```mdx
+<FileText size={20} /> **Documents**
+
+<Phone className="inline-block mr-2" size={20} /> **[Contact Us](/wiki/contacts)**
+```
+
+**Result:**
+
+<FileText size={20} /> **Documents**
+
+<Phone className="inline-block mr-2" size={20} /> **[Contact Us](/wiki/contacts)**
+
+### 3. Icon Sizes
+
+```mdx
+<Users size={16} /> Small (16px)
+<Users size={20} /> Medium (20px)
+<Users size={24} /> Large (24px)
+<Users size={32} /> Extra Large (32px)
+```
+
+**Result:**
+
+<Users size={16} /> Small (16px)
+<Users size={20} /> Medium (20px)
+<Users size={24} /> Large (24px)
+<Users size={32} /> Extra Large (32px)
+
+### 4. Icon with Text Link
+
+```mdx
+<Target className="inline-block mr-2" size={20} /> **[Mission](/wiki/mission)**
+```
+
+**Result:**
+
+<Target className="inline-block mr-2" size={20} /> **[Mission](/wiki/mission)**
+
+## Common Icon Mappings
+
+| Section | Icon | Component |
+|---------|------|-----------|
+| Mission/Goals | 🎯 | `<Target />` |
+| Documents | 📄 | `<FileText />` |
+| Contact | 📞 | `<Phone />` |
+| People/Team | 👥 | `<Users />` |
+| Folder/Files | 📁 | `<Folder />` |
+| Resources | 📖 | `<BookOpen />` |
+| Settings | ⚙️ | `<Settings />` |
+| Finance | 💰 | `<DollarSign />` |
+| HR | 👤 | `<UserCog />` |
+| Process | 🔄 | `<Workflow />` |
+
+## Styling Icons
+
+### Inline with Margin
+
+```mdx
+<Phone className="inline-block mr-2" size={20} />
+```
+
+### Custom Colors (via Tailwind)
+
+```mdx
+<Phone className="text-blue-500" size={20} />
+<Phone className="text-red-500" size={20} />
+<Phone className="text-green-500" size={20} />
+```
+
+### Icon Buttons
+
+```mdx
+<button className="flex items-center gap-2 px-4 py-2 bg-blue-500 text-white rounded">
+  <Phone size={16} /> Call Us
+</button>
+```
+
+## Automated Icon Replacement
+
+The wiki has a script that automatically replaces broken Google Sites images with appropriate icons:
+
+```bash
+node scripts/fix-google-images.js
+```
+
+This script:
+1. Finds broken image links
+2. Determines appropriate icon based on context
+3. Adds icon imports to the page
+4. Replaces images with icon + text links
+
+## Finding Icons
+
+Visit [lucide.dev/icons](https://lucide.dev/icons) to:
+- Browse all available icons
+- Search by keyword
+- Copy icon names for import
+
+---
+
+**Quick Reference:**
+
+```mdx
+// 1. Import at top
+import { IconName } from 'lucide-react'
+
+// 2. Use in content
+<IconName size={20} /> Text
+
+// 3. With link
+<IconName className="inline-block mr-2" size={20} /> **[Link Text](/url)**
+```
